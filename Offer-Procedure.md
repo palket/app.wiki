@@ -90,9 +90,9 @@ When an offer is **Accepted** but not finalized for a certain period (e.g., 180 
 
 Below is a simplified diagram showing potential outcomes for a Receiver and a Sender under different cases. The **Delta** row shows how each action changes the balance of the Receiver or Sender, and the **Total** row shows the cumulative effect.
 
-![](https://github.com/palket/app/palket_decision_tree.png)
+![](https://github.com/palket/app/blob/main/palket_decision_tree.png)
 
-> ![(Note: The numeric values are purely illustrative and do not necessarily match the exact token amounts used in the real contract. They serve to demonstrate how different actions affect each party’s balance.)]
+> Note: The numeric values are purely illustrative and they do not include fees in ETH required to perform calls to the contract. They serve to demonstrate how different actions affect each party’s balance.
 
 ## Typical Exchange (Receiver-Initiated Example)
 
@@ -141,8 +141,6 @@ sequenceDiagram
    - Bob receives the locked product value plus his deposit, minus the finalize fee.  
    - Alice gets her deposit back, minus that same finalize fee (which goes to the contract owner).
 
-> ![Placeholder image of a happy receiver and sender celebrating a successful transaction]
-
 ---
 
 ## Sender-Initiated Exchange (High-Level)
@@ -183,8 +181,6 @@ Palket provides a trustworthy environment for making exchanges on-chain. By comb
 ### Further Reading
 
 - **[Palket Source Code](#)**  
-- **[Usage Examples](#)**  
-- **[Fees and Contract Owner Profit Details](#)**
 
 **Happy Trading!**
 
